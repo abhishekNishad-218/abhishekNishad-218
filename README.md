@@ -188,20 +188,6 @@ I enjoy learning new technologies, solving programming challenges, and building 
 
 ---
 
-<!-- CONTRIBUTION SNAKE -->
-<h2 align="center">🐍 Watch My Contributions Get Eaten!</h2>
-
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/abhishekNishad-218/abhishekNishad-218/output/github-contribution-grid-snake-dark.svg"
-    />
-
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/abhishekNishad-218/abhishekNishad-218/output/github-contribution-grid-snake.svg"
-    />
 
     <img
       src="https://raw.githubusercontent.com/abhishekNishad-218/abhishekNishad-218/output/github-contribution-grid-snake.svg"
