@@ -162,7 +162,7 @@ I enjoy learning new technologies, solving programming challenges, and building 
 
 ---
 
-<!-- GITHUB STATISTICS -->
+<!-- <!-- GITHUB STATISTICS -->
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
@@ -173,7 +173,44 @@ I enjoy learning new technologies, solving programming challenges, and building 
   <img width="49%"
   src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishekNishad-218&layout=compact&theme=midnight-purple&hide_border=true"
   alt="Top Languages"/>
+</p> -->
+
+<!-- GITHUB STATISTICS -->
+<h2 align="center">📊 GitHub Statistics</h2>
+
+<p align="center">
+  <img
+    src="./github-metrics.svg"
+    alt="GitHub Statistics and Languages"
+    width="100%"
+  />
 </p>
+
+---
+
+<!-- CONTRIBUTION SNAKE -->
+<h2 align="center">🐍 Watch My Contributions Get Eaten!</h2>
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/abhishekNishad-218/abhishekNishad-218/output/github-contribution-grid-snake-dark.svg"
+    />
+
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/abhishekNishad-218/abhishekNishad-218/output/github-contribution-grid-snake.svg"
+    />
+
+    <img
+      src="https://raw.githubusercontent.com/abhishekNishad-218/abhishekNishad-218/output/github-contribution-grid-snake.svg"
+      alt="GitHub Contribution Snake"
+      width="100%"
+    />
+  </picture>
+</p>
+
 
 <!-- GITHUB STREAK -->
 <h3 align="center">🔥 Contribution Streak</h3>
@@ -222,7 +259,7 @@ I enjoy learning new technologies, solving programming challenges, and building 
 </p>
 
 ---
-
+<!-- 
 <!-- CONTRIBUTION SNAKE -->
 <h2 align="center">🐍 Watch My Contributions Get Eaten!</h2>
 
@@ -232,7 +269,7 @@ I enjoy learning new technologies, solving programming challenges, and building 
     alt="Contribution Snake Animation"
     width="100%"
   />
-</p>
+</p> -->
 
 <!--
 CREATE FILE: .github/workflows/snake.yml
