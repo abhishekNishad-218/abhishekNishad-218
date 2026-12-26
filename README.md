@@ -259,7 +259,7 @@ I enjoy learning new technologies, solving programming challenges, and building 
 </p>
 
 ---
-<!-- 
+
 <!-- CONTRIBUTION SNAKE -->
 <h2 align="center">🐍 Watch My Contributions Get Eaten!</h2>
 
@@ -269,7 +269,7 @@ I enjoy learning new technologies, solving programming challenges, and building 
     alt="Contribution Snake Animation"
     width="100%"
   />
-</p> -->
+</p>
 
 <!--
 CREATE FILE: .github/workflows/snake.yml
